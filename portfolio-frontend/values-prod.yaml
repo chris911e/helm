@@ -1,9 +1,7 @@
-# Prod overrides (merged on top of values.yaml)
-replicaCount: 2
-
-resources:
-  requests:
-    cpu: 50m
-    memory: 64Mi
-  limits:
-    memory: 128Mi
+replicaCount: 1
+image:
+  repository: ghcr.io/chris911e/portfolio-frontend
+  tag: 1.1.3
+  pullPolicy: IfNotPresent
+imagePullSecrets:
+  - name: ghcr-pull

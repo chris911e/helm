@@ -6,10 +6,6 @@ image:
   tag: ""
   pullPolicy: IfNotPresent
 
-tunnel:
-  secret: cloudflared-token
-  tokenKey: token
-
 metricsPort: 2000
 
 resources: {}

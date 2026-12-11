@@ -1,2 +1,5 @@
-# Dev overrides (merged on top of values.yaml)
 replicaCount: 1
+
+tunnel:
+  secret: cloudflared-dev-token
+  tokenKey: token

@@ -1,0 +1,5 @@
+replicaCount: 1
+
+tunnel:
+  secret: cloudflared-prod-token
+  tokenKey: token

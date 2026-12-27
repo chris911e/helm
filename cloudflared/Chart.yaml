@@ -3,4 +3,4 @@ name: cloudflared
 description: Cloudflare Tunnel connector (cloudflared) using a remotely-managed tunnel token
 type: application
 version: 1.0.0
-appVersion: "2026.10.1"
+appVersion: "2026.12.2"

@@ -40,7 +40,7 @@ spec:
         fsGroup: 1000 # lets the app write to the volume
       containers:
         - name: ads-trainer
-          image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           securityContext:
             runAsNonRoot: true

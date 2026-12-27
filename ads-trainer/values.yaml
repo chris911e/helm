@@ -1,0 +1,22 @@
+fullnameOverride: ads-trainer
+nameSuffix: ""
+revisionHistoryLimit: 5
+
+secretName: ads-trainer
+
+publicUrl: ""
+ppsUrl: ""
+ppsClientId: ""
+
+image:
+  repository: ghcr.io/chris911e/ads-trainer
+  tag: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets:
+  - name: ghcr-pull
+
+servicePort: 80
+storage: 1Gi
+storageClassName: ""
+resources: {}

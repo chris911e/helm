@@ -35,6 +35,7 @@ are opened on the home network.
 | Chart | What it runs | Namespace (dev) |
 | --- | --- | --- |
 | [`portfolio-frontend`](portfolio-frontend/) | The portfolio site image from `ghcr.io/chris911e/portfolio-frontend` | `dev` |
+| [`ads-trainer`](ads-trainer/) | Exam trainer from `ghcr.io/chris911e/ads-trainer`, with its SQLite database on a volume | `dev` |
 | [`cloudflared`](cloudflared/) | Cloudflare Tunnel connector (remotely managed tunnel) | `cloudflared` |
 
 ## Layout
@@ -97,6 +98,7 @@ Create them in each namespace before syncing:
 | Namespace | Secret | Key | Used by |
 | --- | --- | --- | --- |
 | `dev` | `ghcr-pull` | (docker-registry) | image pulls |
+| `dev` | `ads-trainer` | `SESSION_SECRET` | signs the login cookie of ads-trainer |
 | `cloudflared` | `cloudflared-token` | `token` | cloudflared tunnel token |
 
 For example:

@@ -1,0 +1,4 @@
+nameSuffix: -prod
+
+image:
+  tag: 0.0.15

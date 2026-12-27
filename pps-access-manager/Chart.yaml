@@ -1,0 +1,6 @@
+apiVersion: v2
+name: pps-access-manager
+description: Login service for all projects
+type: application
+version: 0.0.1
+appVersion: "0.0.15"

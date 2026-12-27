@@ -1,0 +1,30 @@
+fullnameOverride: pps-access-manager
+# Set per environment, for example "-dev" for pps-access-manager-fe-dev.
+nameSuffix: ""
+revisionHistoryLimit: 5
+
+secretName: pps-access-manager
+
+image:
+  repository: ghcr.io/chris911e/pps-access-manager
+  tag: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+
+frontend:
+  replicaCount: 1
+  servicePort: 80
+  resources: {}
+
+backend:
+  replicaCount: 1
+  # Networks the frontend pods are in, so that the backend sees the visitors' real addresses.
+  forwardedAllowIps: 10.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+  resources: {}
+
+postgres:
+  image: postgres:18-alpine
+  storage: 2Gi
+  storageClassName: ""
+  resources: {}

@@ -3,4 +3,4 @@ publicUrl: https://ads-dev.piffels.ch
 ppsUrl: https://oauth-dev.piffels.ch
 ppsClientId: efa7ca32-ad13-4026-b9c0-e4b8a6e687c3
 image:
-  tag: 0.0.4
+  tag: 0.0.5

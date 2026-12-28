@@ -1,7 +1,7 @@
 nameSuffix: -dev
-secretName: ae-trainer-dev
+secretName: ae-trainer
 publicUrl: https://ae-dev.piffels.ch
 ppsUrl: https://oauth-dev.piffels.ch
-ppsClientId: ""
+ppsClientId: "b778facf-db21-431e-80c0-ac29834a1068"
 image:
   tag: 0.0.1

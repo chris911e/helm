@@ -1,0 +1,5 @@
+apiVersion: v2
+name: ae-trainer
+description: Vocabulary trainer for Academic English
+type: application
+version: 0.0.1
